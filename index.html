@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyMaster — Interactive Examination Reviewer</title>
+  <meta name="description" content="Offline interactive examination reviewer for Discrete Mathematics, Information Management, Technopreneurship, Object-Oriented Programming and IS Project Management.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238B5CF6'/%3E%3Cpath d='M9 10h9a4 4 0 0 1 0 8h-4a4 4 0 0 0 0 8h9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/learning.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <button class="btn ghost icon" id="menuBtn" aria-controls="sidebar" aria-expanded="true"></button>
+    <a class="brand" href="#/dashboard"><span class="logo" aria-hidden="true">S</span><span class="bname">StudyMaster</span><span class="bsub">Interactive Examination Reviewer</span></a>
+    <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
+    <div class="top-actions" id="topActions"></div>
+  </header>
+  <div class="sessbar" id="sessbar" hidden role="status"></div>
+  <aside class="sidebar" id="sidebar"><div id="sidenav"></div></aside>
+  <div class="scrim" id="scrim" aria-hidden="true"></div>
+  <main id="main" tabindex="-1"><div id="loading" class="loading" role="status">Loading your reviewer…</div></main>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <noscript><p style="padding:2rem">StudyMaster needs JavaScript enabled to run.</p></noscript>
+
+  <!-- engine (load order matters; no modules so the site works from file://) -->
+  <script src="js/registry.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/sql-sim.js"></script>
+  <!-- educational content -->
+  <script src="data/discrete/lessons.js"></script>
+  <script src="data/discrete/questions.js"></script>
+  <script src="data/discrete/formulas.js"></script>
+  <script src="data/information-management/lessons.js"></script>
+  <script src="data/information-management/examples.js"></script>
+  <script src="data/information-management/questions.js"></script>
+  <script src="data/techno/lessons.js"></script>
+  <script src="data/techno/questions.js"></script>
+  <script src="data/oop/lessons-a.js"></script>
+  <script src="data/oop/lessons-b.js"></script>
+  <script src="data/oop/questions-a.js"></script>
+  <script src="data/oop/questions-b.js"></script>
+  <script src="data/project-management/lessons.js"></script>
+  <script src="data/project-management/questions.js"></script>
+  <!-- app -->
+  <script src="js/data-index.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/question-renderer.js"></script>
+  <script src="js/quiz-engine.js"></script>
+  <script src="js/lessons.js"></script>
+  <script src="js/flashcards.js"></script>
+  <script src="js/views-a.js"></script>
+  <script src="js/views-b.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

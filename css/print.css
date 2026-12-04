@@ -1,0 +1,21 @@
+/* Print: white background and dark text regardless of theme */
+:root, :root[data-theme] {
+  --bg: #fff; --card: #fff; --side: #fff; --surface2: #f3f4f6; --text: #000; --text2: #333; --muted: #555; --border: #999;
+  --accent: #4c1d95; --accent-soft: #f3f0ff; --ok-text: #065f46; --bad-text: #991b1b; --warn-text: #92400e;
+  --code-bg: #fff; --tk-k: #000; --tk-s: #000; --tk-c: #444; --tk-n: #000; --tk-t: #000; --venn-fill: #c4b5fd;
+}
+body { background: #fff !important; color: #000 !important; font-size: 11pt; }
+.topbar, .sidebar, .scrim, .toasts, .sessbar, .no-print, .toc, .st-actions, .lh-tools, .lesson-nav, .navigator, .q-actions, .actions-bar, .read-progress, .def-act, .codewrap > .row, .code-h button, .filters, .pager, .seg, .skip, .page-head .muted { display: none !important; }
+main { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+.card { border: 0 !important; box-shadow: none !important; padding: 0 !important; background: #fff !important; }
+.reader-body, .grid2, .quiz-body { display: block !important; }
+a { color: #000; text-decoration: none; }
+details { display: block; } details > summary { list-style: none; }
+details:not([open]) > *:not(summary) { display: block !important; }
+.lx[hidden] { display: none !important; }
+pre, table, figure, .def, .formula, .p-card, .rev-item, .p-qs > li, .callout { break-inside: avoid; }
+h1, h2, h3 { break-after: avoid; }
+.p-lesson { break-before: page; } .p-lesson:first-child { break-before: auto; }
+.print-title { font-size: 16pt; }
+pre.code { white-space: pre-wrap; } pre.code .ln { white-space: pre-wrap; }
+.flashcard, .fc-ctrl, .fc-rate { display: none !important; }
